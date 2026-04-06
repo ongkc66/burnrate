@@ -1,0 +1,16 @@
+{
+  "name": "Burnrate",
+  "short_name": "Burnrate",
+  "description": "See what your meetings really cost.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#09090b",
+  "theme_color": "#34c759",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
